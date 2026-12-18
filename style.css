@@ -180,7 +180,7 @@ main { width: min(940px, calc(100% - 48px)); margin: 0 auto; }
 .interest-list span { padding: .36rem .7rem; color: #1b4d48; background: var(--accent-pale); border-radius: 99px; font-size: .74rem; font-weight: 650; }
 
 .portrait-wrap { position: relative; align-self: center; aspect-ratio: 1; margin: 0; }
-.portrait-crop { position: absolute; inset: 0; overflow: hidden; border-radius: 50%; outline: 1px solid var(--line); }
+.portrait-crop { position: absolute; inset: 0; overflow: hidden; border-radius: 50%; }
 .portrait-crop img {
   display: block;
   width: 85%;
