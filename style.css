@@ -179,9 +179,8 @@ main { width: min(940px, calc(100% - 48px)); margin: 0 auto; }
 .interest-list { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .65rem; }
 .interest-list span { padding: .36rem .7rem; color: #1b4d48; background: var(--accent-pale); border-radius: 99px; font-size: .74rem; font-weight: 650; }
 
-.portrait-wrap { position: relative; align-self: center; aspect-ratio: 4/5; margin: 0; }
+.portrait-wrap { position: relative; align-self: center; aspect-ratio: 1; margin: 0; }
 .portrait-wrap img { position: relative; z-index: 1; display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 27%; filter: saturate(.78) contrast(1.02); }
-.portrait-accent { position: absolute; z-index: 0; right: -12px; bottom: -12px; width: 68%; height: 76%; background: var(--accent-pale); }
 
 .profile-button { display: flex; align-items: center; justify-content: center; gap: .52rem; min-height: 52px; padding: .55rem .7rem; border: 1px solid var(--line); border-radius: 4px; color: var(--ink-soft); background: #fff; font-size: .76rem; font-weight: 750; line-height: 1.15; transition: color .2s, background .2s, border-color .2s, transform .2s; }
 .profile-button:hover { color: #fff; background: var(--ink); border-color: var(--ink); transform: translateY(-2px); }
@@ -378,7 +377,7 @@ footer a { color: var(--accent); font-weight: 700; }
 .papers-page-heading { display: flex; align-items: end; justify-content: space-between; gap: 30px; }
 
 /* Crop the thin black edges embedded in the source portrait. */
-.portrait-crop { position: relative; z-index: 1; display: block; width: 100%; height: 100%; overflow: hidden; }
+.portrait-crop { position: absolute; inset: 0; display: block; overflow: hidden; border-radius: 50%; }
 .portrait-crop img { transform: scale(1.035); transform-origin: center; }
 .portrait-column { grid-column: 2; grid-row: 1; align-self: center; display: flex; justify-content: flex-end; width: 100%; }
 .portrait-stack { display: flex; flex-direction: column; align-items: center; width: 66.6667%; margin-right: 12px; }
